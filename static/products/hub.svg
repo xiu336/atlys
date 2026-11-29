@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+<rect width="640" height="480" fill="#ffffff"/>
+<ellipse cx="320" cy="395" rx="224" ry="19" fill="#f0f1f3"/>
+<title>USB hub category illustration</title>
+<path d="M478 225h24c42 0 24-64 59-64" fill="none" stroke="#c4cad3" stroke-width="15" stroke-linecap="round"/>
+<rect x="550" y="143" width="46" height="36" rx="9" fill="#e4e7ec" stroke="#b7bec8" stroke-width="3"/>
+<rect x="588" y="150" width="24" height="22" rx="7" fill="#8c95a1"/>
+<rect x="103" y="165" width="384" height="162" rx="30" fill="#d6dbe2" stroke="#b5bdc8" stroke-width="3"/>
+<rect x="112" y="172" width="365" height="106" rx="24" fill="#e9ecf0"/>
+<rect x="137" y="289" width="57" height="19" rx="4" fill="#4b535e"/>
+<rect x="210" y="289" width="57" height="19" rx="4" fill="#4b535e"/>
+<rect x="283" y="289" width="57" height="19" rx="4" fill="#4b535e"/>
+<rect x="358" y="291" width="38" height="14" rx="7" fill="#4b535e"/>
+<rect x="414" y="291" width="34" height="14" rx="3" fill="#4b535e"/>
+<path d="M147 296h37m36 0h37m36 0h37" stroke="#a04d48" stroke-width="4"/>
+<circle cx="431" cy="199" r="5" fill="#b74743"/>
+</svg>

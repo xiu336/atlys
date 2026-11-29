@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+<rect width="640" height="480" fill="#ffffff"/>
+<ellipse cx="320" cy="395" rx="224" ry="19" fill="#f0f1f3"/>
+<title>Charger category illustration</title>
+<rect x="261" y="78" width="20" height="78" rx="6" fill="#a7afb9"/>
+<rect x="357" y="78" width="20" height="78" rx="6" fill="#a7afb9"/>
+<rect x="215" y="139" width="208" height="237" rx="35" fill="#e9ebef" stroke="#c5cbd3" stroke-width="4"/>
+<path d="M238 167q0-10 12-10h137q12 0 12 10v159H238Z" fill="#f7f8fa"/>
+<rect x="260" y="198" width="54" height="18" rx="8" fill="#4a5059"/>
+<rect x="329" y="198" width="54" height="18" rx="8" fill="#4a5059"/>
+<rect x="277" y="243" width="88" height="31" rx="6" fill="#434952"/>
+<rect x="286" y="253" width="70" height="7" rx="2" fill="#a04d48"/>
+<path d="m320 302-18 27h17l-6 24 25-34h-18l8-17Z" fill="#c4c9d1"/>
+</svg>

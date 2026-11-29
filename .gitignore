@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+!.env.sample
+.local/
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated screenshots, reports, exports and local test fixtures.
+/qa/
+
+# Historical third-party reference photos are not distributed.
+/static/products/*.jpg

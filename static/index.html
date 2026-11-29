@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e2231a"><title>买对 · 电脑外设兼容核对</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d91c16'/%3E%3Cpath d='M9 16l5 5 10-11' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css?v=plan2"><link rel="stylesheet" href="/static/shop.css?v=orders1"><link rel="stylesheet" href="/static/order-import.css?v=1"><link rel="stylesheet" href="/static/agent-journey.css?v=1"><script defer src="/static/product-images.js?v=orders1"></script><script defer src="/static/agent-journey.js?v=plan2"></script><script defer src="/static/app.js?v=plan2"></script><script defer src="/static/order-import.js?v=1"></script>
+</head>
+<body class="mall-page">
+<div class="utility-bar"><div class="store-width"><span>先核对能否兼容，再决定是否购买。</span><span>本地演示 <i></i> 连接兼容核对 <i></i> 记录由你管理</span></div></div>
+<header class="header">
+  <a class="brand" href="/" aria-label="买对工作台"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 12h16l-1 13H9zM12 12V9a4 4 0 0 1 8 0v3M12 18l3 3 6-6"/></svg></span><span>买对<span class="brand-en">BUYRIGHT</span></span></a>
+  <span class="brand-promise">先核兼容 · 再看是否购买</span>
+  <nav aria-label="主导航"><a class="nav-active" href="/">兼容核对</a><a href="#records-details" id="records-nav">我的设备</a><a href="/pricing.html">服务试价</a></nav>
+  <button id="model-open" class="button secondary"><span class="connection-dot"></span><span id="model-connect-label">模型连接</span></button>
+</header>
+<main class="shell">
+  <form id="request-form" class="request-panel">
+    <div class="search-heading"><label for="request-input">要连接哪些设备？说说电脑、显示器和已有外设</label><span>先核对兼容性 · 未知参数先确认</span></div>
+    <div class="shopping-search"><span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg></span><textarea id="request-input" required maxlength="2000" rows="2" placeholder="例如：我的笔记本要接 4K 显示器，已有一条 HDMI 线，能否直接用？"></textarea><button id="analyze-btn" class="button primary" type="submit">开始核对</button></div>
+    <div class="search-options"><div class="budget-input-group"><label for="budget-input">预算</label><div class="budget-field"><span>¥</span><input id="budget-input" type="number" min="0" max="1000000" step="0.01" required value="500" aria-describedby="budget-note"></div><small id="budget-note">只选预算内的</small></div><label class="mode-label" for="mode-select">运行方式 <select id="mode-select"><option value="model">双 Agent · 真实模型</option><option value="demo">规则演示 · 无模型</option></select></label></div>
+    <div class="demo-entry"><button id="demo-experience" type="button" class="button secondary" aria-describedby="demo-note">免配置体验</button><p id="demo-note">本地规则 · 虚构演示数据 · 不调用模型</p></div>
+  </form>
+  <div class="store-navigation"><span class="category-title"><span aria-hidden="true">☰</span> 数码选购专区</span><div class="scenarios" id="scenarios" aria-label="演示场景"></div></div>
+  <section id="storefront-intro" class="storefront-intro" aria-label="电脑外设连接兼容核对">
+    <aside class="category-menu"><h2>从你的需求出发</h2><button data-category-scene="connect"><span>显示器连接</span><small>视频线 / 接口</small><b aria-hidden="true">›</b></button><button data-category-scene="desk"><span>桌面搭配</span><small>扩展坞 / 键鼠 / 网络</small><b aria-hidden="true">›</b></button><button data-category-scene="enough"><span>用好已有</span><small>先看看，需不需要买</small><b aria-hidden="true">›</b></button></aside>
+    <article class="shopping-hero"><div class="hero-copy"><span class="hero-eyebrow">电脑外设与显示器 · 连接核对</span><h1>先核对能不能用，<br>再决定要不要买。</h1><p>结合你录入的电脑、显示器和已有外设，找出可行连接方案；资料未知时先确认，不凭猜测推荐。</p><a class="hero-action" href="#request-form">开始检查连接方案 <span aria-hidden="true">→</span></a></div><div class="hero-products" id="hero-products" aria-label="数码商品参考图片"></div></article>
+    <aside class="advisor-card"><span class="advisor-emblem" aria-hidden="true">✓</span><h2>兼容核对流程</h2><p>先判断已有设备能否满足，再找真正缺少的配件。</p><ol><li><b>01</b><span>整理连接需求<small>设备、用途和预算</small></span></li><li><b>02</b><span>核对已有设备<small>接口、规格与未知项</small></span></li><li><b>03</b><span>判断是否需要买<small>说明可行方案与待确认信息</small></span></li></ol><span class="advisor-note">依据当前录入资料演示</span></aside>
+  </section>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <section id="result-panel" class="decision" aria-label="购物建议与质检" aria-live="polite"></section>
+  <section class="records panel" aria-label="个人商品货架">
+      <details id="records-details" open>
+        <summary><span><span class="shelf-accent" aria-hidden="true"></span>我的购物记录 <small>已经买到的，值得继续用好</small></span><span class="record-edit">展开 / 收起 <span aria-hidden="true">⌄</span></span></summary>
+        <div class="shelf-import"><div><strong>把订单里的商品，变成你的已购清单</strong><p>上传截图 → 核对商品和状态 → 保存到货架</p></div><button id="order-import-open" type="button" class="button primary">导入订单截图</button></div>
+        <div class="record-tabs" role="tablist" aria-label="记录类型">
+          <button id="owned-tab" role="tab" aria-selected="true">已购买的商品 <span id="owned-count">0</span></button>
+          <button id="browsed-tab" role="tab" aria-selected="false">正在考虑的商品 <span id="browsed-count">0</span></button>
+        </div>
+        <div id="records-list" class="records-list">正在载入演示记录…</div>
+        <details class="record-tools"><summary>管理商品清单 <span>添加商品、导入或导出记录</span></summary><div class="record-management"><div class="record-add"><label for="record-select">添加一条记录</label><div class="add-row"><select id="record-select" aria-label="选择已有商品"></select><button id="add-record" class="button secondary">添加</button></div></div>
+        <button id="custom-open" class="text-button">＋ 录入商品与京东链接</button>
+        <div class="record-files"><button id="import-btn" class="text-button">导入 JSON</button><button id="export-btn" class="text-button">导出记录</button><input id="records-file" type="file" accept=".json,application/json" hidden></div>
+        </div></details><p class="aside-note">点击“更换图片”上传自己的商品照片。参考图片不代表具体型号；你可以更新购买状态，让建议更准确。</p>
+      </details>
+  </section>
+  <footer class="data-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9S4 17 4 12V6zM12 8v5M12 16h.01"/></svg><p>内置商品、规格和价格为虚构演示数据。京东入口打开搜索或你提供的链接，尚未接入账户、实时价格或支付。</p></footer>
+</main>
+<dialog id="model-dialog">
+  <form method="dialog" class="dialog-header"><div><span class="dialog-kicker">由你选择的智能</span><h2>连接你的模型</h2></div><button class="icon-button" aria-label="关闭模型连接">×</button></form>
+  <div class="dialog-body"><p>购物和质检会分别真实请求模型。支持原生工具调用的 Chat Completions 服务可接入；密钥只保留在本页内存。</p>
+    <label for="model-provider">快速填写</label><select id="model-provider"><option value="deepseek">DeepSeek</option><option value="custom">自定义兼容服务</option></select>
+    <label for="model-base">购物 Agent · API 基础地址</label><input id="model-base" type="url" value="https://api.deepseek.com" placeholder="https://api.deepseek.com">
+    <label for="model-name">模型名称</label><input id="model-name" value="deepseek-flash" maxlength="160" placeholder="服务商提供的模型名称">
+    <label for="model-key">API 密钥</label><input id="model-key" type="password" autocomplete="off" maxlength="2048" placeholder="填写你自己的 API Key">
+    <label class="reviewer-toggle" for="reviewer-separate"><input id="reviewer-separate" type="checkbox">为质检 Agent 单独配置模型</label>
+    <p class="small-label">默认使用同一模型，质检拥有独立提示和上下文。可用不同模型交叉审查。</p>
+    <div id="reviewer-fields" hidden>
+      <label for="reviewer-base">质检 Agent · API 基础地址</label><input id="reviewer-base" type="url" placeholder="https://api.deepseek.com">
+      <label for="reviewer-name">质检模型名称</label><input id="reviewer-name" maxlength="160" placeholder="deepseek-flash 或其他模型">
+      <label for="reviewer-key">质检 API 密钥</label><input id="reviewer-key" type="password" autocomplete="off" maxlength="2048" placeholder="填写该服务自己的密钥">
+    </div>
+    <p id="model-status" class="form-message" role="status">测试会真实请求模型。保存后，点击“开始核对”才会运行双 Agent。</p>
+    <p class="small-label"><a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener noreferrer">查看 DeepSeek 当前模型名称 ↗</a></p>
+    <div class="dialog-actions"><button id="test-model" class="button secondary">测试工具调用</button><button id="save-model" class="button primary">保存并使用</button></div>
+  </div>
+</dialog>
+<dialog id="custom-dialog" aria-labelledby="custom-dialog-title">
+  <form method="dialog" class="dialog-header"><h2 id="custom-dialog-title">录入一件商品</h2><button class="icon-button" aria-label="关闭商品参数">×</button></form>
+  <form id="custom-form" class="dialog-body">
+    <p>填写你核实的规格，空白视为未知。本版不会自动从商品链接抓取参数。</p>
+    <label for="custom-name">商品名称</label><input id="custom-name" required maxlength="100">
+    <div class="form-grid"><div><label for="custom-kind">类型</label><select id="custom-kind"><option value="hub">扩展坞</option><option value="cable">连接线 / PD 供电线</option><option value="dock">桌面坞</option><option value="laptop">笔记本</option><option value="monitor">显示器</option><option value="keyboard">键盘</option><option value="charger">充电器</option><option value="other">其他商品</option></select></div><div><label for="custom-price">录入价格（元）</label><input id="custom-price" type="number" min="0" max="1000000" step="0.01" required></div></div>
+    <label for="custom-url">京东或其他商品来源链接</label><input id="custom-url" type="url" required placeholder="https://item.jd.com/…">
+    <details class="spec-form" open><summary>核实接口与规格</summary><div class="form-grid">
+      <div><label for="custom-input">连接线 / 扩展坞输入</label><select id="custom-input"><option value="">未知</option><option value="usb_c">USB-C</option><option value="hdmi">HDMI</option><option value="displayport">DisplayPort</option></select></div>
+      <div><label for="custom-output">连接线 / 扩展坞输出</label><select id="custom-output"><option value="">未知</option><option value="usb_c">USB-C</option><option value="hdmi">HDMI</option><option value="displayport">DisplayPort</option></select></div>
+      <div><label for="custom-resolution">视频输出分辨率</label><select id="custom-resolution"><option value="">未知</option><option value="4K">4K</option><option value="1080p">1080p</option></select></div>
+      <div><label for="custom-refresh">刷新率（Hz）</label><input id="custom-refresh" type="number" min="0" max="1000"></div>
+      <div><label for="custom-usba">USB-A 数量</label><input id="custom-usba" type="number" min="0" max="1000"></div>
+      <div><label for="custom-power-required">笔记本额定所需功率（W）</label><input id="custom-power-required" type="number" min="0" max="1000"></div>
+      <div><label for="custom-pd-input">PD 输入功率上限（W）</label><input id="custom-pd-input" type="number" min="0" max="1000"></div>
+      <div><label for="custom-pd-output">向电脑 PD 输出功率（W）</label><input id="custom-pd-output" type="number" min="0" max="1000"></div>
+      <div><label for="custom-pd-source-min">所需 PD 电源最低功率（W）</label><input id="custom-pd-source-min" type="number" min="0" max="1000"></div>
+      <div><label for="custom-pd-cable-w">PD 供电线额定功率（W）</label><input id="custom-pd-cable-w" type="number" min="0" max="1000"></div>
+      <div><label for="custom-ethernet">网口</label><select id="custom-ethernet"><option value="">未知</option><option value="yes">有</option><option value="no">无</option></select></div>
+      <div><label for="custom-video">USB-C 视频支持</label><select id="custom-video"><option value="">未知</option><option value="yes">支持</option><option value="no">不支持</option></select></div>
+      <div><label for="custom-hdmi">HDMI 接口</label><select id="custom-hdmi"><option value="">未知</option><option value="yes">有</option><option value="no">无</option></select></div>
+      <div><label for="custom-displayport">DisplayPort 接口</label><select id="custom-displayport"><option value="">未知</option><option value="yes">有</option><option value="no">无</option></select></div>
+      <div><label for="custom-video-cable">是否随附视频线</label><select id="custom-video-cable"><option value="">未知</option><option value="yes">是</option><option value="no">否</option></select></div>
+      <div><label for="custom-pd-cable">是否随附 PD 供电线</label><select id="custom-pd-cable"><option value="">未知</option><option value="yes">是</option><option value="no">否</option></select></div>
+    </div><p class="spec-note">按商品资料分别填写输入、输出和所需功率；空白为未知，0 表示已确认不提供。显示器接口按视频输入核对。</p></details>
+    <div class="dialog-actions"><button id="custom-submit" class="button primary" type="submit">录入到浏览记录</button></div><p id="custom-status" class="form-message" role="status"></p>
+  </form>
+</dialog>
+<dialog id="order-import-dialog" aria-labelledby="order-import-title">
+  <form method="dialog" class="dialog-header"><div><span class="dialog-kicker">只整理商品信息</span><h2 id="order-import-title">导入订单截图</h2></div><button id="order-import-close" class="icon-button" aria-label="关闭订单截图导入">×</button></form>
+  <div class="dialog-body order-import-body">
+    <p>只保留商品名称、图片、购买状态和可见价格。识别结果先由你核对，确认后才加入清单。</p>
+    <ol class="import-steps"><li class="active">1 选择截图</li><li>2 核对商品</li><li>3 保存到货架</li></ol>
+    <div id="order-upload-step">
+      <label for="order-screenshot-file" class="screenshot-drop"><span class="upload-symbol" aria-hidden="true">＋</span><strong>选择一张订单截图</strong><span>JPG / PNG / WebP · 最大 5 MB</span><input id="order-screenshot-file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <div id="order-screenshot-preview" hidden><img id="order-screenshot-image" alt="待识别的订单截图预览"><div><strong id="order-screenshot-name"></strong><p>请先裁掉姓名、地址、手机号等区域。点击“识别商品”后，这张截图会发送给你选择的视觉模型；原截图不保存。</p></div></div>
+      <details id="order-vision-settings" open><summary>截图识别模型 <span>需要支持图片输入</span></summary><div class="vision-fields">
+        <label for="order-model-source">使用哪个连接</label><select id="order-model-source"><option value="separate">单独配置视觉模型</option><option value="advisor">使用已配置的购物模型（需支持图片）</option></select>
+        <div id="order-vision-fields"><label for="order-vision-base">API 基础地址</label><input id="order-vision-base" type="url" placeholder="https://你的服务地址/v1" autocomplete="off"><label for="order-vision-name">视觉模型名称</label><input id="order-vision-name" maxlength="160" placeholder="服务商提供的视觉模型名称" autocomplete="off"><label for="order-vision-key">API 密钥</label><input id="order-vision-key" type="password" maxlength="2048" autocomplete="off" placeholder="仅保留在当前页面内存"></div>
+        <p class="small-label">支持带 image_url 的 Chat Completions 接口。是否支持图片取决于具体服务和模型，购物模型连接成功不代表可识图。</p>
+      </div></details>
+      <div class="dialog-actions"><button id="order-manual" type="button" class="button secondary">手动整理</button><button id="order-extract" type="button" class="button primary" disabled>识别商品</button></div>
+    </div>
+    <form id="order-review-step" hidden>
+      <p id="order-extract-summary" class="review-summary"></p><div id="order-extract-warnings"></div><div id="order-draft-list"></div>
+      <div class="import-review-tools"><button id="order-add-row" type="button" class="text-button">＋ 添加漏掉的商品</button><span>状态不明确的商品会保留为“待确认”</span></div>
+      <div class="dialog-actions"><button id="order-back" type="button" class="button secondary">返回截图</button><button id="order-confirm" type="submit" class="button primary">确认并保存</button></div>
+    </form>
+    <p id="order-import-status" class="form-message" role="status" aria-live="polite"></p>
+  </div>
+</dialog>
+</body></html>

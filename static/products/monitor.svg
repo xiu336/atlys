@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+<rect width="640" height="480" fill="#ffffff"/>
+<ellipse cx="320" cy="395" rx="224" ry="19" fill="#f0f1f3"/>
+<title>Monitor category illustration</title>
+<rect x="104" y="62" width="432" height="300" rx="14" fill="#3e4249"/>
+<rect x="119" y="77" width="402" height="258" rx="3" fill="#eef0f3"/>
+<rect x="147" y="105" width="132" height="13" rx="6.5" fill="#b74743"/>
+<rect x="147" y="134" width="213" height="8" rx="4" fill="#c7ccd3"/>
+<rect x="147" y="165" width="128" height="139" rx="8" fill="#d9dde4"/>
+<rect x="292" y="165" width="201" height="61" rx="8" fill="#e1e4e9"/>
+<rect x="292" y="243" width="201" height="61" rx="8" fill="#e1e4e9"/>
+<circle cx="320" cy="349" r="3" fill="#9fa5ae"/>
+<path d="M292 362h56l8 38h-72Z" fill="#b9bfc8"/>
+<path d="M247 400h146l22 15H225Z" fill="#d4d8df"/>
+</svg>

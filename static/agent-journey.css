@@ -1,0 +1,47 @@
+/* A compact evidence timeline uses the established shopping colors and spacing. */
+.agent-journey,.agent-follow-up { margin-bottom:var(--s5); padding:var(--s5); }
+.journey-heading { display:flex; align-items:center; justify-content:space-between; gap:var(--s4); }
+.journey-heading>span { color:var(--muted); font-size:var(--t-small); flex-shrink:0; }
+.journey-heading h2,.agent-follow-up h2 { font-size:var(--t-heading); margin-top:var(--s1); }
+.journey-intro { color:var(--muted); font-size:var(--t-small); margin:var(--s3) 0 var(--s4); }
+.journey-list { list-style:none; margin:0; padding:0; }
+.journey-item { position:relative; display:grid; grid-template-columns:36px minmax(0,1fr); gap:var(--s3); padding:var(--s3) 0; }
+.journey-item+.journey-item { border-top:1px solid var(--line); }
+.journey-number { display:grid; place-items:center; align-self:start; height:32px; font-size:var(--t-small); border-radius:var(--r1); color:var(--blue); background:var(--blue-wash); font-variant-numeric:tabular-nums; font-weight:600; }
+.journey-note { min-width:0; }
+.journey-note>summary { position:relative; cursor:pointer; min-height:44px; padding-right:32px; list-style:none; }
+.journey-note>summary::-webkit-details-marker { display:none; }
+.journey-stage { display:block; font-size:var(--t-body); font-weight:650; }
+.journey-stage small { color:var(--muted); font-size:var(--t-small); margin-left:var(--s2); font-weight:400; }
+.journey-opinion { display:block; color:var(--ink); font-size:var(--t-body); line-height:1.8; margin-top:var(--s1); overflow-wrap:anywhere; }
+.journey-note:not([open]) .journey-opinion { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+.journey-expand { position:absolute; right:0; top:0; display:grid; place-items:center; width:28px; height:44px; color:var(--blue); }
+.journey-note[open] .journey-expand { transform:rotate(45deg); }
+.journey-detail { margin-top:var(--s3); padding:var(--s3) var(--s4); background:var(--faint); border-radius:var(--r1); font-size:var(--t-small); overflow-wrap:anywhere; }
+.journey-detail-label { font-weight:600; }
+.journey-detail ul { padding-left:18px; margin:var(--s2) 0; }
+.journey-detail li { margin-top:var(--s1); }
+.journey-detail .answer-evidence { margin:var(--s3) 0; }
+.journey-unknown { margin-top:var(--s3); color:var(--muted); border-left:2px solid var(--control); padding-left:var(--s3); }
+.journey-next { border-top:1px solid var(--line); padding-top:var(--s3); margin-top:var(--s3); }
+.journey-next strong { color:var(--blue); margin-right:var(--s2); }
+.agent-follow-up { border-color:var(--control); }
+.agent-follow-up>ol { padding-left:22px; margin:var(--s4) 0; }
+.agent-follow-up>ol>li { padding:var(--s2) 0; }
+.agent-follow-up>ol p { color:var(--muted); font-size:var(--t-small); margin-top:var(--s1); }
+.agent-follow-up label { display:block; font-size:var(--t-body); }
+.agent-follow-up textarea { min-height:96px; font-size:var(--t-body); }
+.follow-up-actions { display:flex; align-items:center; justify-content:space-between; gap:var(--s4); margin-top:var(--s3); }
+.follow-up-actions>span { color:var(--muted); font-size:var(--t-small); }
+.agent-follow-up .form-message { color:var(--error); margin-top:var(--s2); font-size:var(--t-small); }
+@media(max-width:600px) {
+  .agent-journey,.agent-follow-up { padding:var(--s4); }
+  .journey-heading { align-items:flex-start; flex-wrap:wrap; gap:var(--s2); }
+  .journey-heading h2,.agent-follow-up h2 { font-size:20px; }
+  .journey-item { grid-template-columns:28px minmax(0,1fr); gap:var(--s2); }
+  .journey-number { height:28px; }
+  .journey-detail { padding:var(--s3); }
+  .journey-detail .evidence-chip { max-width:100%; }
+  .follow-up-actions { flex-wrap:wrap; gap:var(--s2); }
+  .follow-up-actions>.button { width:100%; }
+}

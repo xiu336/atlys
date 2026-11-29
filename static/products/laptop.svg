@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+<rect width="640" height="480" fill="#ffffff"/>
+<ellipse cx="320" cy="395" rx="224" ry="19" fill="#f0f1f3"/>
+<title>Laptop category illustration</title>
+<rect x="124" y="83" width="392" height="270" rx="17" fill="#40444b"/>
+<rect x="139" y="99" width="362" height="235" rx="5" fill="#eef0f3"/>
+<path d="M139 279 290 174l103 72 108-56v144H139Z" fill="#dfe2e7"/>
+<rect x="174" y="132" width="98" height="10" rx="5" fill="#b74743"/>
+<rect x="174" y="153" width="65" height="7" rx="3.5" fill="#c1c6ce"/>
+<circle cx="320" cy="91" r="3" fill="#777c85"/>
+<path d="M124 353h392l77 34q5 7-8 10H55q-13-3-8-10Z" fill="#c3c8d0"/>
+<path d="M124 353h392l41 22H83Z" fill="#e3e6eb"/>
+<path d="M265 353h110l14 11H251Z" fill="#b2b8c1"/>
+<path d="M61 393h518" stroke="#8f959f" stroke-width="5" stroke-linecap="round"/>
+</svg>

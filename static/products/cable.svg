@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+<rect width="640" height="480" fill="#ffffff"/>
+<ellipse cx="320" cy="395" rx="224" ry="19" fill="#f0f1f3"/>
+<title>USB cable category illustration</title>
+<path d="M204 163c-97 8-116 211 35 218h139c139-3 108-184 16-184-93 0-124 125-20 127 81 2 72-110 19-144" fill="none" stroke="#b7bec8" stroke-width="22" stroke-linecap="round"/>
+<path d="M204 163c-97 8-116 211 35 218h139c139-3 108-184 16-184-93 0-124 125-20 127 81 2 72-110 19-144" fill="none" stroke="#e3e6eb" stroke-width="14" stroke-linecap="round"/>
+<rect x="163" y="83" width="63" height="39" rx="10" fill="#a4acb6"/>
+<rect x="154" y="113" width="81" height="81" rx="17" fill="#eceef2" stroke="#bcc3cd" stroke-width="3"/>
+<rect x="175" y="91" width="39" height="9" rx="4.5" fill="#535b66"/>
+<rect x="365" y="96" width="58" height="39" rx="10" fill="#a4acb6"/>
+<rect x="356" y="126" width="77" height="77" rx="17" fill="#eceef2" stroke="#bcc3cd" stroke-width="3"/>
+<rect x="376" y="104" width="36" height="9" rx="4.5" fill="#535b66"/>
+<path d="M174 168h41M376 178h37" stroke="#b74743" stroke-width="5" stroke-linecap="round"/>
+</svg>
